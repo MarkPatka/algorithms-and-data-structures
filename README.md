@@ -24,3 +24,24 @@ dotnet run
 ```
 
 Для каждой задачи описание и список подзадач находятся в файле `Task.md` рядом с проектом.
+
+## Начало работы для студента
+
+Форк делать не нужно — ты добавлен как соавтор и работаешь прямо в этом репозитории, но **в своей ветке**. Ветка `main` защищена: писать в неё напрямую нельзя, изменения попадают туда только через Pull Request после ревью.
+
+```bash
+git clone git@github.com:MarkPatka/algorithms-and-data-structures.git
+cd algorithms-and-data-structures
+git checkout -b feature/kaleidoscope   # своя ветка под конкретную задачу
+# ... пишешь код ...
+git add -A
+git commit -m "Решение задачи Калейдоскоп"
+git push -u origin feature/kaleidoscope
+```
+
+Потом на GitHub нажми **Compare & pull request** — откроется Pull Request, который придёт преподавателю на код-ревью. После замечаний правишь код в той же ветке, снова `commit` и `push` — PR обновится автоматически.
+
+Несколько советов:
+- Называй ветку по задаче: `feature/hanoi-towers`, `feature/palindrome` и т. п.
+- Одна задача — одна ветка и один Pull Request.
+- Пиши понятные сообщения коммитов на русском или английском.
