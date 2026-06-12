@@ -37,4 +37,8 @@
     <Project Path="block_9/TheGroupsOfSimilar/TheGroupsOfSimilar.csproj" />
     <Project Path="block_9/TheLongestPath/TheLongestPath.csproj" />
   </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="README.md" />
+  </Folder>
 </Solution>
