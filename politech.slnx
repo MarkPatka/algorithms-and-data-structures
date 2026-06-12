@@ -1,0 +1,40 @@
+<Solution>
+  <Folder Name="/block_1/">
+    <Project Path="block_1/ArraysIntroduction/ArraysIntroduction.csproj" />
+    <Project Path="block_1/Kaleidoscope/Kaleidoscope.csproj" />
+  </Folder>
+  <Folder Name="/block_2/">
+    <Project Path="block_2/BestTeacher/BestTeacher.csproj" />
+    <Project Path="block_2/ColoredRoofs/ColoredRoofs.csproj" />
+  </Folder>
+  <Folder Name="/block_3/">
+    <Project Path="block_3/TwoDimentionalArraySearch/TwoDimentionalArraySearch.csproj" />
+  </Folder>
+  <Folder Name="/block_4/">
+    <Project Path="block_4/CosmicFlight/CosmicFlight.csproj" />
+    <Project Path="block_4/JaggedArraySort/JaggedArraySort.csproj" />
+  </Folder>
+  <Folder Name="/block_5/">
+    <Project Path="block_5/DisksSort/DisksSort.csproj" />
+    <Project Path="block_5/NLetterWords/NLetterWords.csproj" />
+  </Folder>
+  <Folder Name="/block_6/">
+    <Project Path="block_6/FlatCostCalculation/FlatCostCalculation.csproj" />
+    <Project Path="block_6/SegmentsSort/SegmentsSort.csproj" />
+  </Folder>
+  <Folder Name="/block_7/">
+    <Project Path="block_7/HanoiTowers/HanoiTowers.csproj" />
+    <Project Path="block_7/PlaceTheBraces/PlaceTheBraces.csproj" />
+    <Project Path="block_7/Subsidies/Subsidies.csproj" />
+  </Folder>
+  <Folder Name="/block_8/">
+    <Project Path="block_8/AriphmeticExpressionParsing/AriphmeticExpressionParsing.csproj" />
+    <Project Path="block_8/PalindromeSearch/PalindromeSearch.csproj" />
+    <Project Path="block_8/TheBiggestNumber/TheBiggestNumber.csproj" />
+  </Folder>
+  <Folder Name="/block_9/">
+    <Project Path="block_9/IndexedFileSearch/IndexedFileSearch.csproj" />
+    <Project Path="block_9/TheGroupsOfSimilar/TheGroupsOfSimilar.csproj" />
+    <Project Path="block_9/TheLongestPath/TheLongestPath.csproj" />
+  </Folder>
+</Solution>
