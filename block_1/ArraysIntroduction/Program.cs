@@ -1,2 +1,1 @@
-﻿
-int[] a = [1,2,3];
+﻿bool[,] arr = new bool[50, 12];
